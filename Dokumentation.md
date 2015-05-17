@@ -1,3 +1,3 @@
-# Dukumentation
+# Dokumentation
 
 ##  Einleitung
